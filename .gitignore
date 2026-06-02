@@ -1,0 +1,14 @@
+.venv/
+logs/
+.pids/
+__pycache__/
+*.py[cod]
+*$py.class
+*.swp
+.DS_Store
+*.log
+*.env
+*.pytest_cache
+web_lab10/.pytest_cache/
+*.db-journal
+.web_lab10_event_bus.sqlite3*
